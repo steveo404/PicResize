@@ -4,6 +4,8 @@ import os
 import sys
 import time
 import shutil
+import tkinter as tk
+from tkinter import filedialog, messagebox
 
 def fileCount(folder):
     # count the number of files in a directory
@@ -53,3 +55,12 @@ def folder_copy(originalFolder, newFolder):
         print(f"Error: The destination folder '{newFolder}' already exists.")
     except Exception as e:
         print(f"An error occurred: {e}")
+
+def select_folder():
+    # Opens a folder selection dialog and prints the selected path.
+    folder_path = filedialog.askdirectory(initialdir="/home/steveo/Pictures")
+
+    if folder_path:  # Check if a folder was selected (not canceled)
+        return folder_path
+    else:
+        print("Folder selection canceled.")

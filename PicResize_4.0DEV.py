@@ -27,16 +27,6 @@ import customtkinter
 import pfunctions
 
 
-def select_folder():
-    # Opens a folder selection dialog and prints the selected path.
-    folder_path = filedialog.askdirectory(initialdir="/home/steveo/Pictures")
-
-    if folder_path:  # Check if a folder was selected (not canceled)
-        return folder_path
-    else:
-        print("Folder selection canceled.")
-    
-
 def folder_copy(originalFolder):
     # Creates a copy of the folder and contents for sizing
     # This avoids corrupting the original photos
@@ -79,7 +69,7 @@ root.withdraw()  # Hide the main Tkinter window
 print("Opening file selection...")
 
 # Call select_folder to allow user to choose directory vs. static assignment as above
-imagedirectory = select_folder()
+imagedirectory = pfunctions.select_folder()
 
 # Check that a directory was selected else end the script
 if imagedirectory is None:
