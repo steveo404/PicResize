@@ -58,7 +58,7 @@ def folder_copy(originalFolder, newFolder):
 
 def select_folder():
     # Opens a folder selection dialog and prints the selected path.
-    folder_path = filedialog.askdirectory(initialdir="/home/steveo/Pictures")
+    folder_path = filedialog.askdirectory(initialdir="/home/steveo/Documents/Code/Python/PicResize/4.0")
 
     if folder_path:  # Check if a folder was selected (not canceled)
         return folder_path

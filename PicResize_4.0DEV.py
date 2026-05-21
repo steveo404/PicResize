@@ -1,7 +1,7 @@
 # Script Name:  PicResize
 # Author:       Steveo
 # Created:      9/21/2025
-# Version:      3.0
+# Version:      4.0
 # 
 # Purpose:
 # Resize photos - specifically jpgs to a smaller size using PIL
@@ -62,6 +62,7 @@ def ask_to_continue(picfolder):
         print("Stopping the operation.")
         result = "no"
         #return result
+
 
 root = tk.Tk()
 root.withdraw()  # Hide the main Tkinter window
