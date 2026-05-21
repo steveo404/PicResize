@@ -9,7 +9,7 @@
 # 2.1 - Keep image orientation - adding ImageOps
 # 3.0 - Create copy of original folder and use that for resizing
 #       Avoids user corrupting/resizing orginal photos
-# 3.1 - Moved folder functions to external file pfunctions
+# 3.1 - Moved some folder functions to external file pfunctions
 
 import os
 import sys
