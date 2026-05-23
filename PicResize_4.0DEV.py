@@ -2,7 +2,7 @@
 # Author:       Steveo
 # Created:      9/21/2025
 # Version:      4.0
-# 
+# Last Edited:  5/21/2026
 # Purpose:
 # Resize photos - specifically jpgs to a smaller size using PIL
 # Version - For Windows and using tkinter for dialogs
@@ -10,6 +10,7 @@
 # 3.0 - Create copy of original folder and use that for resizing
 #       Avoids user corrupting/resizing orginal photos
 # 3.1 - Moved some folder functions to external file pfunctions
+# 4.0 - Moved more functions to pfunctions
 
 import os
 import sys
@@ -32,15 +33,10 @@ def folder_copy(originalFolder):
     # This avoids corrupting the original photos
     # Message box asks if users wants to create copy
 
-    long_message = '''
-    Would you like to copy the following folder and contents?
-
-    This prevents modifying original files.\n
-    '''
+    long_message = "Would you like to copy the selected folder and contents?\n"
     long_message2 = '''
-    \n    Confirm you wish to proceed with copy (YES)
-    
-    Otherwise (NO) the selected folder will be MODIFIED!'''
+    \n(YES) to proceed with copy
+    \n(NO) folder contents MODIFIED!'''
 
     response = messagebox.askyesno("Picture Resize!", long_message + originalFolder + long_message2)
     newFolder = originalFolder + "_sm"
@@ -78,6 +74,7 @@ if imagedirectory is None:
     sys.exit(0)
 
 #********DEBUGGING*******
+messagebox.showwarning("Warning", "Script will modify pictures in selected folder.  Decide if you want to make a copy.")
 folder_copy(imagedirectory)
 sys.exit(0)
 
